@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pip &amp; Paw Pet Shop — Um pouquinho de curiosidade. Muito para amar.</title>
+<meta name="description" content="Pet shop em Ponta Grossa guiado pelo gatinho Pip: brinquedos, alimentação, camas e cuidados com entrega e pedido pelo WhatsApp.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg id="butterfly" viewBox="0 0 54 44" aria-hidden="true">
+  <g class="wing"><ellipse cx="15" cy="14" rx="14" ry="10" fill="#ff8fb2" transform="rotate(-28 15 14)"/><ellipse cx="17" cy="30" rx="11" ry="8" fill="#ffb3c9" transform="rotate(24 17 30)"/><circle cx="13" cy="13" r="3.4" fill="#fff"/></g>
+  <g class="wing"><ellipse cx="39" cy="14" rx="14" ry="10" fill="#7cc7e8" transform="rotate(28 39 14)"/><ellipse cx="37" cy="30" rx="11" ry="8" fill="#a8dcf2" transform="rotate(-24 37 30)"/><circle cx="41" cy="13" r="3.4" fill="#fff"/></g>
+  <ellipse cx="27" cy="22" rx="3" ry="11" fill="#3b2a20"/><circle cx="27" cy="9" r="3.6" fill="#3b2a20"/>
+  <path d="M25 7 Q18 0 14 1 M29 7 Q36 0 40 1" stroke="#3b2a20" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+</svg>
+<div id="pawTrail" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#inicio"><span class="paw">🐾</span>Pip <em>&amp;</em> Paw</a>
+    <button class="burger" id="burger" aria-label="Abrir menu">☰</button>
+    <nav class="links" id="navLinks">
+      <a href="#mundos">Os mundos</a><a href="#loja">Loja</a><a href="#kit">Monte o kit</a><a href="#cuidado">Cuidado extra</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+    </nav>
+    <button class="cartBtn" id="openCart">Cestinha <b id="cartCount">0</b></button>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <div class="wrap heroGrid">
+      <div>
+        <span class="eyebrow">🐱 Siga o Pip, nosso gatinho guia</span>
+        <h1>Um pouquinho de <span class="o">curiosidade</span>.<br>Muito para <span class="g">amar</span>.</h1>
+        <p class="lead">E se um gatinho laranja guiasse você pelo pet shop inteiro? Role a página atrás da borboleta e explore os mundos de brincar, comer, descansar e cuidar — com produtos escolhidos a patinha.</p>
+        <div class="heroCtas">
+          <a class="btn" href="#mundos">Seguir o Pip ↓</a>
+          <a class="btn ghost" href="#loja">Ver os produtos</a>
+        </div>
+        <div class="heroChips">
+          <span class="chip">🚚 Entrega no mesmo dia em Ponta Grossa</span>
+          <span class="chip">💬 Pedido pelo WhatsApp</span>
+          <span class="chip">🎁 Frete grátis acima de R$ 149</span>
+        </div>
+        <div class="stats">
+          <div><b data-count="4800">0</b><span>pets felizes</span></div>
+          <div><b data-count="320">0</b><span>produtos testados</span></div>
+          <div><b>4,9 ★</b><span>avaliação dos tutores</span></div>
+        </div>
+      </div>
+      <div class="heroImg">
+        <div class="frame"><img src="pip.jpg" alt="Gatinho laranja levantando a patinha para uma borboleta amarela no gramado ensolarado" data-parallax="0.05"></div>
+        <div class="floatCard fc1">🦋<div>A borboleta guia<small>ela voa com a sua rolagem</small></div></div>
+        <div class="floatCard fc2">🧡<div>Pip, 8 meses<small>curioso profissional</small></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marqueeWrap"><div class="marquee" aria-hidden="true"><div class="track" id="marqueeTrack"></div></div></div>
+
+  <section id="mundos">
+    <div class="wrap">
+      <div class="secHead center reveal">
+        <span class="eyebrow">A jornada do Pip</span>
+        <h2>Quatro mundos para explorar</h2>
+        <p class="lead">Cada parada da borboleta é um cantinho da loja. Toque em “ver produtos” e a prateleira já abre filtrada para aquele mundo.</p>
+      </div>
+      <article class="world reveal">
+        <div class="wImg"><span class="wNum">01 · Brincar</span><img src="brincar.jpg" alt="Gatinho laranja brincando com bolinha" data-parallax="0.09"></div>
+        <div class="wBody">
+          <h3>Brincar até cansar (a gente)</h3>
+          <p>Brinquedos que despertam o caçador interior: bolinhas que rolam sozinhas, varinhas de penas e túneis para emboscadas estratégicas no meio da sala.</p>
+          <div class="tags"><span class="chip">🪶 Varinhas</span><span class="chip">🎾 Bolinhas</span><span class="chip">🕳️ Túneis</span><span class="chip">🌿 Catnip</span></div>
+          <button class="btn" data-goto-filter="brinquedos">Ver brinquedos →</button>
+        </div>
+      </article>
+      <article class="world rev reveal">
+        <div class="wImg"><span class="wNum">02 · Comer</span><img src="comer.jpg" alt="Gato comendo ração no comedouro" data-parallax="0.09"></div>
+        <div class="wBody">
+          <h3>Comer bem, ronronar depois</h3>
+          <p>Rações premium, sachês e petiscos naturais selecionados com veterinários. E comedouros que cuidam da postura e da bagunça — na medida do possível.</p>
+          <div class="tags"><span class="chip">🍗 Ração premium</span><span class="chip">🐟 Sachês</span><span class="chip">🦴 Petiscos naturais</span></div>
+          <button class="btn" data-goto-filter="alimentacao">Ver alimentação →</button>
+        </div>
+      </article>
+      <article class="world reveal">
+        <div class="wImg"><span class="wNum">03 · Descansar</span><img src="descansar.webp" alt="Gato dormindo enrolado em caminha macia" data-parallax="0.09"></div>
+        <div class="wBody">
+          <h3>Descansar como realeza</h3>
+          <p>Camas-nuvem, mantas e cantinhos elevados para as 16 horas diárias de sono profundo — e para ignorar você com muito conforto.</p>
+          <div class="tags"><span class="chip">☁️ Camas-nuvem</span><span class="chip">🛏️ Mantas</span><span class="chip">🏰 Tocas</span></div>
+          <button class="btn" data-goto-filter="camas">Ver camas →</button>
+        </div>
+      </article>
+      <article class="world rev reveal">
+        <div class="wImg"><span class="wNum">04 · Cuidar</span><img src="cuidar.webp" alt="Tutora escovando o pelo do gato com carinho" data-parallax="0.09"></div>
+        <div class="wBody">
+          <h3>Cuidar com carinho</h3>
+          <p>Escovas, shampoos suaves, arranhadores e tudo para pelo brilhante, unhas aparadas e aquele cheirinho de gato limpo.</p>
+          <div class="tags"><span class="chip">🪮 Escovas</span><span class="chip">🫧 Banho suave</span><span class="chip">🪵 Arranhadores</span></div>
+          <button class="btn" data-goto-filter="cuidados">Ver cuidados →</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="forest reveal">
+      <img class="bg" src="floresta.jpg" alt="Filhote explorando a grama e as folhas" data-parallax="0.12">
+      <div class="in">
+        <span class="eyebrow">🌲 A floresta do Pip</span>
+        <h2>Um mundo para explorar</h2>
+        <p>Na nossa loja em Ponta Grossa, cada prateleira vira uma trilha: cheiros novos, texturas, sons de bolinha. Traga seu pet para explorar com a gente — a primeira visita ganha petisco.</p>
+        <div class="nums">
+          <div><b data-count="12">0</b><span>anos de loja</span></div>
+          <div><b data-count="18">0</b><span>especialistas</span></div>
+          <div><b data-count="96">0</b><span>% voltam sempre</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="loja">
+    <div class="wrap">
+      <div class="secHead reveal">
+        <span class="eyebrow">🛍️ A prateleira do Pip</span>
+        <h2>Siga a curiosidade deles</h2>
+        <p class="lead">Os favoritos da borboleta: o brinquedo Orbit, o comedouro Daily Duo e a cama Cloud Bed — e mais descobertas para cada mundo.</p>
+      </div>
+      <div class="shopTools">
+        <button class="filter on" data-filter="todos">Todos</button>
+        <button class="filter" data-filter="brinquedos">🧶 Brinquedos</button>
+        <button class="filter" data-filter="alimentacao">🍽️ Alimentação</button>
+        <button class="filter" data-filter="camas">☁️ Camas</button>
+        <button class="filter" data-filter="cuidados">🫧 Cuidados</button>
+        <input id="search" type="search" placeholder="Buscar produto…" aria-label="Buscar produto">
+        <select id="sort" aria-label="Ordenar">
+          <option value="relevancia">Mais amados</option>
+          <option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option>
+          <option value="nome">Nome A–Z</option>
+        </select>
+      </div>
+      <div class="grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="kit reveal" id="kit">
+      <div>
+        <span class="eyebrow">🎁 Monte o kit do Pip</span>
+        <h2>Um kit sob medida para o seu explorador</h2>
+        <p class="lead">Conte quem é o seu pet e o Pip monta a cestinha perfeita — com 10% de desconto no conjunto.</p>
+        <div class="opts">
+          <div><label>Quem vai explorar?</label>
+            <div class="pills" data-group="pet">
+              <button class="pill on" data-v="gato">🐱 Gato</button><button class="pill" data-v="cachorro">🐶 Cachorro</button><button class="pill" data-v="filhote">🐣 Filhote</button>
+            </div></div>
+          <div><label>Qual é a missão?</label>
+            <div class="pills" data-group="missao">
+              <button class="pill on" data-v="brincar">🧶 Gastar energia</button><button class="pill" data-v="descansar">☁️ Descansar</button><button class="pill" data-v="cuidar">🫧 Ficar cheiroso</button>
+            </div></div>
+          <div><label>Tamanho do kit</label>
+            <div class="pills" data-group="tamanho">
+              <button class="pill" data-v="2">Essencial · 2 itens</button><button class="pill on" data-v="3">Completo · 3 itens</button><button class="pill" data-v="4">Explorador · 4 itens</button>
+            </div></div>
+        </div>
+      </div>
+      <div class="kitResult">
+        <h3 id="kitTitle">Kit do Pip</h3>
+        <ul id="kitList"></ul>
+        <div class="totRow"><span>Subtotal</span><span id="kitSub"></span></div>
+        <div class="totRow"><span>Desconto do kit (10%)</span><span id="kitDisc" style="color:var(--green)"></span></div>
+        <div class="totRow big"><span>Total do kit</span><span id="kitTotal"></span></div>
+        <button class="btn green" id="addKit" style="width:100%;margin-top:1rem">Adicionar kit à cestinha 🧺</button>
+      </div>
+    </div>
+  </div>
+
+  <section id="cuidado">
+    <div class="wrap">
+      <div class="secHead center reveal">
+        <span class="eyebrow">💚 Um cuidado a mais</span>
+        <h2>Serviços para mimar de verdade</h2>
+        <p class="lead">Agende pelo formulário de contato ou direto no WhatsApp. Buscamos e levamos seu pet em Ponta Grossa.</p>
+      </div>
+      <div class="careGrid">
+        <article class="care reveal"><div class="ic" style="background:var(--sky)">🫧</div><h3>Banho relaxante</h3><p>Água morninha, shampoo hipoalergênico, escovação e aquele perfume suave de pet feliz.</p><p class="pr">a partir de R$ 55</p><button class="btn ghost" data-service="Banho relaxante">Agendar</button></article>
+        <article class="care reveal"><div class="ic" style="background:var(--pink)">✂️</div><h3>Tosa &amp; escovação</h3><p>Tosa higiênica ou na tesoura, corte de unhas e limpeza de ouvidos, sem estresse.</p><p class="pr">a partir de R$ 70</p><button class="btn ghost" data-service="Tosa e escovação">Agendar</button></article>
+        <article class="care reveal"><div class="ic" style="background:var(--mint)">🩺</div><h3>Consulta &amp; vacinas</h3><p>Veterinários parceiros na loja, calendário de vacinas e orientação nutricional gratuita.</p><p class="pr">consulta R$ 120</p><button class="btn ghost" data-service="Consulta veterinária">Agendar</button></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" style="padding-top:1rem">
+    <div class="wrap about">
+      <div class="imgs reveal">
+        <img src="floresta.jpg" alt="Filhote curioso explorando folhas no jardim">
+        <img src="brincar.jpg" alt="Gatinho brincando">
+        <img src="cuidar.webp" alt="Gato sendo escovado com carinho">
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">🧡 Nossa história</span>
+        <h2>Nascemos de um gatinho curioso</h2>
+        <p class="lead">A Pip &amp; Paw começou quando o Pip, ainda filhote, fugiu atrás de uma borboleta e foi parar na porta de uma lojinha em Ponta Grossa. Hoje somos o pet shop onde cada produto passa pelo teste da patinha antes de ir para a prateleira.</p>
+        <ul class="checks">
+          <li>Produtos testados e aprovados por pets de verdade</li>
+          <li>Equipe que conhece seu pet pelo nome (e pelo apelido)</li>
+          <li>Entrega no mesmo dia e assinatura de ração com desconto</li>
+          <li>Feiras de adoção todo primeiro sábado do mês</li>
+        </ul>
+        <a class="btn green" href="#contato">Venha nos visitar</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:1rem">
+    <div class="wrap">
+      <div class="secHead center reveal"><span class="eyebrow">💬 Tutores apaixonados</span><h2>Quem seguiu a borboleta</h2></div>
+      <div class="testi">
+        <article class="reveal"><div class="stars">★★★★★</div><p>“A cama Cloud Bed acabou com a disputa pelo meu travesseiro. Minha gata dorme enrolada igual ao Pip da foto.”</p><div class="who"><span class="avatar" style="background:var(--orange)">M</span><div><b>Mariana S.</b><br><small>tutora da Nina · Centro</small></div></div></article>
+        <article class="reveal"><div class="stars">★★★★★</div><p>“O Orbit salvou meu home office: o Thor brinca sozinho por horas e eu consigo trabalhar em paz.”</p><div class="who"><span class="avatar" style="background:var(--green)">R</span><div><b>Rafael T.</b><br><small>tutor do Thor · Uvaranas</small></div></div></article>
+        <article class="reveal"><div class="stars">★★★★★</div><p>“Peço pelo WhatsApp de manhã e à tarde já chegou. A equipe ainda manda foto do banho da Mel.”</p><div class="who"><span class="avatar" style="background:#e87aa1">C</span><div><b>Camila P.</b><br><small>tutora da Mel · Oficinas</small></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="finale reveal">
+      <img src="dormindo.jpg" alt="Gatinho laranja dormindo enrolado em cobertor macio">
+      <div class="cap">
+        <span class="eyebrow">🌙 Fim da jornada… por hoje</span>
+        <h2>Espaço para pequenas aventuras</h2>
+        <p>Depois de brincar, comer e explorar, o Pip se enrosca na caminha. Amanhã a borboleta volta — e a gente também. Garanta os favoritos dele na sua cestinha.</p>
+        <a class="btn" href="#loja">Ver os favoritos do Pip</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="contato">
+    <div class="wrap">
+      <div class="secHead reveal"><span class="eyebrow">📍 Ponta Grossa · PR</span><h2>Perguntas &amp; agendamento</h2></div>
+      <div class="contact">
+        <div>
+          <div class="faq">
+            <details><summary>Vocês entregam no mesmo dia?</summary><p>Sim! Pedidos feitos até às 16h chegam no mesmo dia em Ponta Grossa. Acima de R$ 149 o frete é grátis; abaixo, R$ 12.</p></details>
+            <details><summary>Posso trocar um produto que meu pet não curtiu?</summary><p>Pode. Em até 15 dias trocamos brinquedos e camas sem uso aparente — sabemos que gatos têm opinião própria.</p></details>
+            <details><summary>Como funciona a assinatura de ração?</summary><p>Você escolhe a ração e a frequência (15, 30 ou 45 dias) e ganha 12% de desconto em toda entrega. Pause ou cancele quando quiser pelo WhatsApp.</p></details>
+            <details><summary>Preciso agendar o banho?</summary><p>Recomendamos agendar, principalmente aos sábados. Use o formulário ao lado ou chame no WhatsApp — buscamos e levamos seu pet.</p></details>
+          </div>
+          <div class="info" style="margin-top:1.2rem">
+            <h3>Pip &amp; Paw Pet Shop</h3>
+            <p class="lead" style="font-size:1rem">Av. Vicente Machado, 1234 — Centro, Ponta Grossa/PR<br>Seg a sáb, 8h às 19h · Dom, 9h às 13h<br>WhatsApp (42) 99999-0000</p>
+            <iframe title="Mapa de Ponta Grossa" loading="lazy" src="https://www.google.com/maps?q=Ponta+Grossa,+PR&amp;output=embed"></iframe>
+          </div>
+        </div>
+        <form class="formCard" id="bookForm">
+          <h3>Agendar um cuidado 🐾</h3>
+          <p class="lead" style="font-size:1rem">Preencha e enviamos tudo prontinho para o nosso WhatsApp.</p>
+          <div class="two">
+            <div class="field"><label for="fName">Seu nome</label><input id="fName" required placeholder="Ex.: Jonathan"></div>
+            <div class="field"><label for="fPet">Nome do pet</label><input id="fPet" required placeholder="Ex.: Pip"></div>
+          </div>
+          <div class="two">
+            <div class="field"><label for="fService">Serviço</label>
+              <select id="fService"><option>Banho relaxante</option><option>Tosa e escovação</option><option>Consulta veterinária</option><option>Vacinas</option><option>Hospedagem</option></select></div>
+            <div class="field"><label for="fSize">Porte</label>
+              <select id="fSize"><option>Pequeno (até 10 kg)</option><option>Médio (10–25 kg)</option><option>Grande (acima de 25 kg)</option><option>Gato</option></select></div>
+          </div>
+          <div class="two">
+            <div class="field"><label for="fDate">Data</label><input id="fDate" type="date" required></div>
+            <div class="field"><label for="fTime">Horário</label>
+              <select id="fTime"><option>09:00</option><option>10:30</option><option>13:30</option><option>15:00</option><option>16:30</option></select></div>
+          </div>
+          <div class="field"><label for="fObs">Observações</label><textarea id="fObs" rows="3" placeholder="Alergias, temperamento, busca em casa…"></textarea></div>
+          <button class="btn green" style="width:100%" type="submit">Enviar pelo WhatsApp 💬</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footGrid">
+      <div><a class="logo" href="#inicio" style="color:#fff"><span class="paw">🐾</span>Pip <em>&amp;</em> Paw</a>
+        <p style="color:#e8d5c0;line-height:1.65">Um pouquinho de curiosidade. Muito para amar. Pet shop em Ponta Grossa guiado por um gatinho e uma borboleta.</p></div>
+      <div><h4>Os mundos</h4><a href="#mundos">Brincar</a><a href="#mundos">Comer</a><a href="#mundos">Descansar</a><a href="#mundos">Cuidar</a></div>
+      <div><h4>Loja</h4><a href="#loja">Produtos</a><a href="#kit">Monte o kit</a><a href="#cuidado">Serviços</a><a href="#sobre">Sobre nós</a></div>
+      <div><h4>Contato</h4><a href="#contato">Av. Vicente Machado, 1234</a><a href="#contato">Centro · Ponta Grossa/PR</a><a href="https://wa.me/5542999990000" target="_blank" rel="noopener">WhatsApp (42) 99999-0000</a></div>
+    </div>
+    <p style="border-top:1px solid rgba(255,255,255,.15);padding-top:1.2rem;margin-top:2rem;color:#cbb49c">© 2026 Pip &amp; Paw Pet Shop · Preços e endereço de exemplo · Feito com 🧡 e patinhas</p>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Cestinha de compras">
+  <div class="drawerHead"><h3>🧺 Sua cestinha</h3><button class="x" id="closeCart" aria-label="Fechar">✕</button></div>
+  <div class="drawerBody">
+    <div class="shipBar"><span id="shipMsg"></span><div class="bar"><i id="shipFill"></i></div></div>
+    <div id="cartItems"></div>
+    <div class="coupon"><input id="coupon" placeholder="Cupom (tente PIP10)"><button class="btn ghost" id="applyCoupon" style="min-height:46px">Aplicar</button></div>
+    <div class="field"><label for="buyerName">Seu nome</label><input id="buyerName" placeholder="Como te chamamos?"></div>
+    <div class="field"><label for="delivery">Entrega</label>
+      <select id="delivery"><option value="entrega">Entregar em casa (Ponta Grossa)</option><option value="retirada">Retirar na loja</option></select></div>
+  </div>
+  <div class="drawerFoot">
+    <div class="totRow"><span>Subtotal</span><span id="subTotal">R$ 0,00</span></div>
+    <div class="totRow" id="discRow" style="display:none;color:var(--green)"><span>Desconto PIP10</span><span id="discVal"></span></div>
+    <div class="totRow"><span>Frete</span><span id="shipVal">—</span></div>
+    <div class="totRow big"><span>Total</span><span id="grandTotal">R$ 0,00</span></div>
+    <button class="btn green" id="checkout" style="width:100%;margin-top:.7rem">Finalizar pelo WhatsApp 💬</button>
+  </div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modalCard">
+    <button class="x" id="closeModal" aria-label="Fechar">✕</button>
+    <div class="mph"><img id="mImg" alt=""></div>
+    <div class="mbd">
+      <span class="eyebrow" id="mCat"></span>
+      <h3 id="mName" style="font-size:2rem"></h3>
+      <div class="stars" id="mStars"></div>
+      <p class="lead" id="mDesc" style="font-size:1rem"></p>
+      <ul class="checks" id="mFeats"></ul>
+      <div class="priceRow"><span class="price" id="mPrice"></span><span class="old" id="mOld"></span></div>
+      <div style="display:flex;gap:.8rem;align-items:center;margin-top:1.2rem;flex-wrap:wrap">
+        <span class="qty"><button id="mMinus" aria-label="Diminuir">−</button><b id="mQty">1</b><button id="mPlus" aria-label="Aumentar">+</button></span>
+        <button class="btn" id="mAdd" style="flex:1">Adicionar à cestinha</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
